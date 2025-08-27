@@ -1,0 +1,105 @@
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+/* --bg-orange-hsl: hsl(30 100% 50%);
+--bg-green-hsl: hsl(150 100% 50%);
+--bg-blue-hsl: hsl(250 100% 50%);
+--bg-pink-hsl: hsl(320 100% 50%); */
+
+:root {
+	/* colors */
+	--bg-orange-hsl: 30 100% 50%;
+	--bg-green-hsl: 150 100% 50%;
+	--bg-blue-hsl: 250 100% 50%;
+	--bg-pink-hsl: 320 100% 50%;
+	--bg-orange-oklch: 0.8 0.16 30;
+	--bg-green-oklch: 0.8 0.16 150;
+	--bg-blue-oklch: 0.8 0.16 250;
+	--bg-pink-oklch: 0.8 0.16 320;
+	--clr-stop-1: #27c10b;
+	--clr-stop-2: #ff00ea;
+}
+
+body {
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.bg-orange-hsl {
+	background: hsl(var(--bg-orange-hsl));
+}
+
+.bg-green-hsl {
+	background: hsl(var(--bg-green-hsl));
+}
+
+.bg-blue-hsl {
+	background: hsl(var(--bg-blue-hsl));
+}
+
+.bg-pink-hsl {
+	background: hsl(var(--bg-pink-hsl));
+}
+
+.bg-orange-oklch {
+	background: oklch(var(--bg-orange-oklch));
+}
+
+.bg-orange-oklch-alpha {
+	background: oklch(var(--bg-orange-oklch) / 0.6);
+}
+
+.bg-green-oklch {
+	background: oklch(var(--bg-green-oklch));
+}
+
+.bg-blue-oklch {
+	background: oklch(var(--bg-blue-oklch));
+}
+
+.bg-pink-oklch {
+	background: oklch(var(--bg-pink-oklch));
+}
+
+.gradient-rgb {
+	background-image: linear-gradient(
+		in srgb,
+		var(--clr-stop-1),
+		var(--clr-stop-2)
+	);
+}
+
+.gradient-oklch {
+	background-image: linear-gradient(
+		in oklch,
+		var(--clr-stop-1),
+		var(--clr-stop-2)
+	);
+}
+
+.gradient-oklab {
+	background-image: linear-gradient(
+		in oklab,
+		var(--clr-stop-1),
+		var(--clr-stop-2)
+	);
+}
+
+body {
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 1rem;
+	max-width: 250px;
+
+	& > div {
+		aspect-ratio: 1 / 1;
+		display: grid;
+		place-items: center;
+	}
+}
